@@ -1,3 +1,3 @@
 * [[Home]]
 * [[Configurations]]
-* [[BatchManager]]
+* [[Batch Manager|BatchManager]]
