@@ -6,11 +6,11 @@
 
 * ### HECConfiguration
 
-  * BatchIntervalInMiliseconds (*Define how long batch manager should waiting for before send log events*)
-  * BatchSizeCount (*Define how much objects batch manager should have to send log events*)
-  * DefaultTimeoutInMiliseconds (*Define default http client post to **Splunk** call timeout*)
-  * SplunkCollectorUrl (*Define **Splunk** HEC URL*)
-  * Token (*Define **Splunk** HEC token*)
+  * BatchIntervalInMiliseconds (*Define how long batch manager should waiting for before send log events*. **Defaults** is **5 seconds**.)
+  * BatchSizeCount (*Define how much objects batch manager should have to send log events*. **Default** are **10 events**)
+  * DefaultTimeoutInMiliseconds (*Define default http client post to **Splunk** call timeout*. **Default** are **10 seconds**)
+  * SplunkCollectorUrl (*Define **Splunk** HEC URL*.)
+  * Token (*Define **Splunk** HEC token*.)
 
 * ### SocketConfiguration
 
