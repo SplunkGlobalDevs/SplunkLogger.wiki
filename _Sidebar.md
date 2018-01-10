@@ -1,5 +1,6 @@
 * [[Home]]
 * [[Configurations]]
-* [[Providers]]
-* [[Loggers]]
 * [[Batch Configuration]]
+* Loggers
+  * [[HEC Loggers]]
+  * [[Socket Loggers]]
