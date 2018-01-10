@@ -1,0 +1,1 @@
+Errors and improvements can be discussed at [issues](/vtex/SplunkLogger/issues/new) page
